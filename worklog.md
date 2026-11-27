@@ -12,4 +12,4 @@ La domanda di ricerca è: **_Come cambia la rappresentazione degli abiti nelle f
 1. ho creato la tabella su google sheet
 2. ho selezionato i metadati di interesse sull'immagine
 3. ho escluso "lenguage" perchè il mio prototipo è solo sullo studio di immagini di riviste italiane
-4. ho scaricato e importato il file .csv su GitHub
+4. ho scaricato e importato il file **moda_tabella_metadata.csv** su GitHub 
