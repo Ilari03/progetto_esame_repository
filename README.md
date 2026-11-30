@@ -11,6 +11,6 @@ Creato il **27-11-2026**
 
 - Text: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - Code: See the `LICENSE` file.
-- Metadata: [Choose a CC license!]
+- Metadata: 0
 - Images and other third-party material belong to their holders,
   see the relevant section.
