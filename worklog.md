@@ -16,4 +16,4 @@ La domanda di ricerca è: **_Come cambia la rappresentazione degli abiti nelle f
 
 ### 30-11-26
 - aggiunta del file 'LICENSE' nel mio repository per il progetto d'esame 
-- aggiunta riferimento ai diritti e licenze nel mio file README
+- aggiunta riferimento ai diritti e licenze nel mio file README e scelto per i _metadata_ il CC0 (Public Domain)
