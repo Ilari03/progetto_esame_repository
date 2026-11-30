@@ -1,0 +1,26 @@
+field,definition,DC equivalent,required,value rule,value source,example
+image_id,id univoco dell'immagine,identifier,si,IMG + triple digit,N/A,IMG001
+titolo,nome dato all'immagine,title,si,free text,N/A,Impermeabili Pirelli
+data,anno di creazione,date,si,gg-mm-aaaa,N/A,18-02-1940
+artist,creatore dell'immagine,creator,si,free text,N/A,N/A
+artist_id,id univoco dell'artista,identifier,si,Qnnnnnnn,Wikidata,N/A
+type,il genere dell'immagine ,type,si,free text,N/A,illustrazione
+type_id,id univoco del genere,identifier,si,n,Nuovo soggettario,7878
+subject,soggetto dell'immagine,subjcet,si,free text,N/A,impermeabile
+subject_id,id univoco del soggetto,identifier,si,n,Wikidata,Q3796839
+pagina,pagina della rivista in cui è collocata l'immagine,identifier,si,p.n,N/A,p.6
+description,breve descrizione dell'immagine,description,si,free text,N/A,pubblicità sugli  impermeabili Pirelli per tutta la famiglia
+formato,formato dell'immagine,format,si,free text,N/A,pagina intera
+colore,colore dell'immagine,N/A,si,B/N o free text,N/A,B/N
+tema,tema dell'immagine,N/A,si,free text,N/A,pubblicità 
+tema_id,id univoco del tema,identifier,si,nnnn,Nuovo soggettario,1061
+rivista,nome della rivista che contiene l'immagine,title,si,free text,N/A,Dea
+rivista_id,id univoco della rivista,identifier,si,Qnnnnnnn,Wikidata,N/A
+coverage_rivista,spazio temporale della rivista,coverage,si,aaaa-aaaa,N/A,1933-1948
+lenguage,lingua della rivista,lenguage,no,,,
+publisher,entità che rende l'immagine pubblica,publisher,si,free text,N/A,Biblioteca Nazionale Centrale
+luogo,luogo dove si trova la biblioteca,N/A,si,free text,N/A,Roma
+luogo_id,id univoco del luogo,N/A,si,nnnnnnnn,GeoNames.org,11856544
+source,la risorsa da dove viene l'immagine,source,si,URL,http://digitale.bnc.roma.sbn.it/tecadigitale/visore/#/main/viewer?idMetadato=7901459&type=bncr,http://digitale.bnc.roma.sbn.it/tecadigitale/visore/#/main/viewer?idMetadato=7901459&type=bncr
+relation,una risorsa legata all'immagine,relation,si,URL,http://digitale.bnc.roma.sbn.it/tecadigitale/,http://digitale.bnc.roma.sbn.it/tecadigitale/
+rights,diritti sull'immagine,rights,si,free text,N/A,© 2019 B.N.C.R Tutti i diritti riservati
