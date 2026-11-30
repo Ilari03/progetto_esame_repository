@@ -1,7 +1,7 @@
 # Worklog 
 Worklog per il progetto d'esame in _Digital Umanity_
 
-# 27-11-26
+### 27-11-26
 - creazione del mio _repository_ per i file del mio progetto d'esame
 - creazione del _worklog_ per tracciare le tappe di progettazione del mio prototipo digitale
 - creazione della _tabella dei metadati (csv)_ in confronto con il Dublin Core
@@ -14,6 +14,6 @@ La domanda di ricerca è: **_Come cambia la rappresentazione degli abiti nelle f
 3. ho escluso il metadato "lenguage" perchè il mio prototipo è solo sullo studio di immagini di riviste italiane
 4. ho scaricato e importato il file **moda_tabella_metadata.csv** su GitHub 
 
-# 30-11-26
+### 30-11-26
 - aggiunta del file 'LICENSE' nel mio repository per il progetto d'esame 
 - aggiunta riferimento ai diritti e licenze nel mio file README
