@@ -13,3 +13,7 @@ La domanda di ricerca è: **_Come cambia la rappresentazione degli abiti nelle f
 2. ho selezionato i metadati di interesse sull'immagine e spiegato i rispettivi valori per spiegare la tabella dei dati
 3. ho escluso il metadato "lenguage" perchè il mio prototipo è solo sullo studio di immagini di riviste italiane
 4. ho scaricato e importato il file **moda_tabella_metadata.csv** su GitHub 
+
+30-11-26
+- aggiunta del file 'LICENSE' nel mio repository per il progetto d'esame 
+- aggiunta riferimento ai diritti e licenze nel mio file README
