@@ -1,4 +1,4 @@
-# progetto_esame_repository
+# repository_progetto_esame
 Tracciamento del mio prototipo digitale per il corso di _Digital Humanity_
 
 **Ilaria Bucci**
