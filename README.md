@@ -1,7 +1,7 @@
 # progetto_esame_repository
 Tracciamento del mio prototipo digitale per il corso di _Digital Humanity_
 
-**Ilaria Bucci**
+**Ilaria Bucci** matr. n. 0001222090
 
 Laurea Magistrale in Beni archeologici artistici e del paesaggio **storia dell'arte**
 
